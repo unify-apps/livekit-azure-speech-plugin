@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "livekit-plugins-azure-speech-translate"
-version = "1.0.0"
+version = "1.0.1"
 description = "LiveKit Agents plugin for Azure AI Speech (Live Interpreter) realtime translation"
 readme = "README.md"
 license = "Apache-2.0"
@@ -39,7 +39,8 @@ dependencies = [
 ]
 
 [project.urls]
-Repository = "https://github.com/Swayam-Hingu-PE/livekit-azure-speech-translate-plugin"
+Repository = "https://github.com/unify-apps/livekit-azure-speech-plugin"
+Upstream = "https://github.com/Swayam-Hingu-PE/livekit-azure-speech-plugin"
 
 [tool.hatch.build.targets.wheel]
 packages = ["livekit"]

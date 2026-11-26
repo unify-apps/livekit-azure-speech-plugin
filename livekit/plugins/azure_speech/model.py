@@ -230,7 +230,8 @@ class AzureSpeechTranslationModel(llm.RealtimeModel):
     # Lifecycle
     # ------------------------------------------------------------------
 
-    def session(self) -> AzureSpeechTranslationSession:
+    def session(self, *, turn_detection_disabled: bool = False) -> AzureSpeechTranslationSession:
+        # the session runs its own VAD, so the flag is accepted and unused
         from .session import AzureSpeechTranslationSession
 
         sess = AzureSpeechTranslationSession(self)
